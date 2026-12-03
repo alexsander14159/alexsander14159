@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216">
+<rect width="880" height="216" fill="#000000"/>
+
+<path d="M0 0h880M0 215h880" stroke="#00FF41" stroke-opacity=".65"/>
+<path d="M36 40v136" stroke="#00FF41" stroke-width="3"/>
+<g fill="none" stroke="#00FF41" stroke-opacity=".32">
+  <path d="M880 38h-96l-28 28h-42m166 18h-56l-40 40h-72m168 24h-90l-30 30h-68"/>
+  <circle cx="710" cy="66" r="4"/><circle cx="708" cy="124" r="4"/><circle cx="688" cy="178" r="4"/>
+</g>
+<text x="58" y="68" fill="#00FF41" font-size="18" letter-spacing="2" font-family="monospace">@ALEXSANDER14159</text>
+<text x="58" y="121" fill="#FFFFFF" font-size="43" font-weight="700" font-family="Arial,sans-serif">Alexsander Souza Martins</text>
+<text x="58" y="162" fill="#FFFFFF" font-size="22" font-family="Arial,sans-serif">Engenharia da Computação · IFPB</text>
+</svg>
