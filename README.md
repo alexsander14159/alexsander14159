@@ -1,28 +1,14 @@
-<div align="center">
-  <img src="banner.svg" width="100%" alt="Alexsander Souza Martins · Engenharia da Computação no IFPB">
-</div>
+# Alexsander Souza Martins
 
-Estudo Engenharia da Computação no IFPB e busco meu primeiro estágio em desenvolvimento de software, remoto ou em Campina Grande (PB).
+### `>_ About Me`
 
-## <img src="projetos.svg" width="278" height="36" alt="Projetos em destaque">
+Estudo Engenharia da Computação no **IFPB**. Meus projetos atuais são um aplicativo de organização pessoal e uma ferramenta de automação contábil. Busco meu primeiro estágio em desenvolvimento de software, remoto ou em Campina Grande (PB).
 
-### Aplicativo de Rotina
+### `>_ Tech Stack`
 
-Aplicativo para organizar a rotina pessoal.
+Meu ecossistema de desenvolvimento e aprendizado.
 
-[![VER APLICATIVO NO GITHUB](https://img.shields.io/badge/VER%20APLICATIVO-000000?style=flat-square&logoColor=00FF41&logo=github)](https://github.com/alexsander14159/Aplicativo_Rotina)
-
-### RPA Contábil
-
-Projeto em desenvolvimento para automatizar tarefas repetitivas de rotinas contábeis.
-
-[![VER RPA CONTÁBIL NO GITHUB](https://img.shields.io/badge/VER%20RPA%20CONT%C3%81BIL-000000?style=flat-square&logoColor=00FF41&logo=github)](https://github.com/alexsander14159/RPM-CONTABILIDADE)
-
-## <img src="tech-stack.svg" width="158" height="36" alt="Tech Stack">
-
-Tecnologias que fazem parte do meu ecossistema de desenvolvimento e aprendizado.
-
-| Categoria | Tecnologias |
+| &nbsp; | &nbsp; |
 | --- | --- |
 | **Languages** | ![TYPESCRIPT](https://img.shields.io/badge/TYPESCRIPT-000000?style=flat-square&logo=typescript&logoColor=00FF41) ![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-000000?style=flat-square&logo=javascript&logoColor=00FF41) ![PYTHON](https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=00FF41) ![JAVA](https://img.shields.io/badge/JAVA-000000?style=flat-square) ![KOTLIN](https://img.shields.io/badge/KOTLIN-000000?style=flat-square&logo=kotlin&logoColor=00FF41) |
 | **Frontend** | ![REACT](https://img.shields.io/badge/REACT-000000?style=flat-square&logo=react&logoColor=00FF41) ![VITE](https://img.shields.io/badge/VITE-000000?style=flat-square&logo=vite&logoColor=00FF41) ![TAILWIND CSS](https://img.shields.io/badge/TAILWIND%20CSS-000000?style=flat-square&logo=tailwindcss&logoColor=00FF41) ![THREE.JS](https://img.shields.io/badge/THREE.JS-000000?style=flat-square&logo=threedotjs&logoColor=00FF41) ![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=00FF41) ![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css&logoColor=00FF41) |
@@ -32,12 +18,22 @@ Tecnologias que fazem parte do meu ecossistema de desenvolvimento e aprendizado.
 | **CRM** | ![SALESFORCE](https://img.shields.io/badge/SALESFORCE-000000?style=flat-square&logo=salesforce&logoColor=00FF41) |
 | **Automation** | ![RPA](https://img.shields.io/badge/RPA-000000?style=flat-square) ![REST APIS](https://img.shields.io/badge/REST%20APIS-000000?style=flat-square) |
 
-## <img src="atividade.svg" width="326" height="36" alt="Estatísticas e atividade">
+### `>_ Featured Projects`
 
-[![SEGUIDORES NO GITHUB](https://img.shields.io/github/followers/alexsander14159?style=flat-square&logo=github&logoColor=00FF41&label=SEGUIDORES&labelColor=000000&color=000000)](https://github.com/alexsander14159?tab=followers)
+#### [RPA Contábil](https://github.com/alexsander14159/RPM-CONTABILIDADE)
 
-[![REPOSITÓRIOS](https://img.shields.io/badge/REPOSIT%C3%93RIOS-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/alexsander14159?tab=repositories) [![CONTRIBUIÇÕES](https://img.shields.io/badge/CONTRIBUI%C3%87%C3%95ES-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/alexsander14159#js-contribution-activity)
+[![Painel de visão geral da Triagem Contábil](rpa-contabil.webp)](https://github.com/alexsander14159/RPM-CONTABILIDADE)
 
-## <img src="contato.svg" width="122" height="36" alt="Contato">
+Projeto de automação para triagem de documentos contábeis, com processamento local, fila para revisão manual e exportação de lançamentos em Excel.
+
+- **Entrada de documentos** em PDF e XML.
+- **Painel de acompanhamento** com aprovações, pendências de revisão e erros.
+- **Exportação de lançamentos** por mês de competência.
+
+#### [Aplicativo de Rotina](https://github.com/alexsander14159/Aplicativo_Rotina)
+
+Aplicativo voltado à organização da rotina pessoal.
+
+### `>_ Contato`
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-000000?style=flat-square)](https://www.linkedin.com/in/alexsander-souza-martins-a49326410/) [![GITHUB](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/alexsander14159)
