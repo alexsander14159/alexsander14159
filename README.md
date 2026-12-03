@@ -2,7 +2,9 @@
 
 ### `>_ About Me`
 
-Estudo Engenharia da Computação no **IFPB**. Meus projetos atuais são um aplicativo de organização pessoal e uma ferramenta de automação contábil. Busco meu primeiro estágio em desenvolvimento de software, remoto ou em Campina Grande (PB).
+Estudo **Engenharia da Computação no IFPB** e tenho interesse em desenvolvimento de software e automação.  
+Aplico o que aprendo em dois projetos: um app Android de organização pessoal e um sistema de triagem contábil.  
+Busco meu primeiro estágio em desenvolvimento de software, remoto ou em Campina Grande (PB).
 
 ### `>_ Tech Stack`
 
@@ -24,15 +26,23 @@ Meu ecossistema de desenvolvimento e aprendizado.
 
 [![Painel de visão geral da Triagem Contábil](rpa-contabil.webp)](https://github.com/alexsander14159/RPM-CONTABILIDADE)
 
-Projeto de automação para triagem de documentos contábeis, com processamento local, fila para revisão manual e exportação de lançamentos em Excel.
+Sistema de triagem para escritórios contábeis que organiza documentos recebidos por e-mail ou pasta local e prepara os lançamentos para conferência e exportação.
 
-- **Entrada de documentos** em PDF e XML.
-- **Painel de acompanhamento** com aprovações, pendências de revisão e erros.
-- **Exportação de lançamentos** por mês de competência.
+- **Entrada de documentos.** Processa PDFs e XMLs, identifica arquivos duplicados e extrai dados. PDFs digitalizados podem passar por OCR local com Tesseract.js.
+- **Revisão humana.** O painel reúne documentos, pendências e erros para conferência antes da aprovação.
+- **Exportação.** Gera planilhas Excel com lançamentos consolidados por mês de competência.
+
+`TypeScript` `Node.js` `Tesseract.js` `PGlite`
 
 #### [Aplicativo de Rotina](https://github.com/alexsander14159/Aplicativo_Rotina)
 
-Aplicativo voltado à organização da rotina pessoal.
+App Android nativo para organizar metas diárias, registrar treinos e consultar o histórico pelo calendário.
+
+- **Rotina diária.** Checklist de metas e submetas, lembretes configuráveis e diário com registros por voz.
+- **Treinos.** Planejamento semanal e registro de exercícios, séries, repetições, cargas e cardio.
+- **Assistente Jarvis.** Chat e relatório diário com a API Gemini, com o histórico do chat salvo no aparelho.
+
+`Kotlin` `Jetpack Compose` `Room` `WorkManager` `Gemini API`
 
 ### `>_ Contato`
 
