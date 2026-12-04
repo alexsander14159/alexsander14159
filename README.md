@@ -22,11 +22,6 @@ Meu ecossistema de desenvolvimento e aprendizado.
 
 ### `>_ Featured Projects`
 
-#### [Laboratório de Circuitos Lógicos](https://github.com/alexsander14159/Laboratorio-de-circuitos-logicos)
-
-Simulador web inspirado em Sistemas Digitais 1. Monte circuitos, alterne os sinais e confira as saídas na tabela-verdade. Os modos **Só NAND** e **Só NOR** mostram duas formas de implementar XOR com portas universais.
-
-**[Testar a demo](https://laboratorio-de-circuitos-logicos.vercel.app/)**
 
 #### [RPA Contábil](https://github.com/alexsander14159/RPM-CONTABILIDADE)
 
